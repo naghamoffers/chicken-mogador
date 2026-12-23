@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chicken-mogador.netlify.app/sitemap.xml
